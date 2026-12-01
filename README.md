@@ -56,6 +56,7 @@
   
 ### Web3 Job boards
   * [MyWeb3Jobs](https://myweb3jobs.com)
+  * [chainjobs](https://chainjobs.app/) - Free Web3 and freelance job board, 0% platform commission
 
 ## How to contribute
 Wanna see your favourite link here? Just file an issue or directly add a PR with your helpful links :)
