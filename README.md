@@ -50,6 +50,7 @@
   * [Infura](https://infura.io)
   * [QuikNode](https://quiknode.io)
   * [SimpleHash](https://simplehash.com/) - multi-chain NFT API
+  * [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - Ed25519 REST API & MIT MCP server for crypto-funded virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ gift cards
 
 ### Web3 communities
   * [Launchcaster](https://www.launchcaster.xyz/)
