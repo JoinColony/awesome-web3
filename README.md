@@ -50,6 +50,7 @@
   * [Infura](https://infura.io)
   * [QuikNode](https://quiknode.io)
   * [SimpleHash](https://simplehash.com/) - multi-chain NFT API
+  * [Holosol](https://holosol.xyz/) - pay-per-call HTTP 402 (x402 v2) multi-chain RPC (13 EVM chains, Solana, Zcash) and Streamable HTTP MCP server with zero API keys
 
 ### Web3 communities
   * [Launchcaster](https://www.launchcaster.xyz/)
