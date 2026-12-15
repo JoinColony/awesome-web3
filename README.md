@@ -57,5 +57,8 @@
 ### Web3 Job boards
   * [MyWeb3Jobs](https://myweb3jobs.com)
 
-## How to contribute
+#
+* [Crypto winter Tools](https://crypto-winter.xyz/tools/) - Free no-login EVM calldata decoder, Solidity quick-check, and Crypto Winter Index telemetry.
+
+# How to contribute
 Wanna see your favourite link here? Just file an issue or directly add a PR with your helpful links :)
